@@ -43,4 +43,4 @@ The last line in our sample:
 $cmb->object_type( 'options-page' );
 ```
 
-Explicitly sets the object-type for this box. If you skip this, the initial load of the options page will not show your saved values. If you skip this, your metaboxes will display, but any saved values will not be shown in your fields. (I believe this is a minor bug in CMB2, but it's easily worked around.)
+Explicitly sets the object-type for this box. If you skip this, the initial load of the options page will not show your saved values--your metaboxes will display, but any saved values will not be shown in your fields. (I believe this is a minor bug in CMB2, but it's easily worked around.)
