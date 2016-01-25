@@ -28,7 +28,7 @@ function my_options_page() {
 	$tabs = array();
 
 	// add first box: this is just normal CMB2 box creation, with the exception
-	// of the show_on parameter and the call to the object_type method, both essential
+	// of the show_on parameter and call to object_type method, both essential
 	$cmb = new_cmb2_box( array(
 		'id'        => 'test_metabox',
 		'title'     => __( 'Test Metabox', 'cmb2' ),
@@ -78,7 +78,7 @@ function my_options_page() {
 	$tabs[] = array(
 		 'id'    => 'your_tab_id',
          'title' => 'First',
-         'desc'  => '<p>Optional HTML to display above the metaboxes on this tab.</p>',
+         'desc'  => '<p>Optional HTML above the metabox on this tab.</p>',
          'boxes' => array(
 			 'test2_metabox'
 		 ),
@@ -92,8 +92,7 @@ function my_options_page() {
 		),
 	);
 
-    // Our arguments array. For a full list of arguments and their use, see the arguments page.
-
+    // Arguments array. See the arguments page for more detail
 	$args = array(
 		'key'        => $opt_key,
 		'title'      => 'My Options',
