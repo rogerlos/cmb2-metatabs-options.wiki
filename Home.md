@@ -4,4 +4,10 @@ CMO is intended for developers using CMB2 to manage metaboxes and fields. CMO re
 
 To use as a plugin, simply install and activate. To use as a class, copy the files within the "php" and "js" directorys into your project. If you change the relationship of the JS file to the PHP file, you will need to inject or configure the `jsuri` property to point to the JS file.
 
-CMB2 must be initialized before you can call CMO.
+CMB2 must be initialized before you can call CMO. You will probably need to set some argument values, but very simply, you add an options page by calling the class:
+
+```
+new Cmb2_Metatabs_Options( $args );
+```
+
+See the example and arguments pages for more details.
