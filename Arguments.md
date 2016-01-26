@@ -1,6 +1,6 @@
 CMO can accept the following arguments within the `$args` array when being called via `new Cmb2_Metatabs_Options( $args )`. Please check these carefully if your option page is misbehaving.
 
-Show below are the argument keys, their default configuration, and notes on their use.
+Shown below are the argument keys, their default configuration, and notes on their use.
 
 #### key     
 `$args['key'] = (string) 'my_option'`
