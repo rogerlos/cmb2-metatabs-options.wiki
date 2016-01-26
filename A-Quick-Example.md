@@ -66,7 +66,8 @@ function my_options_page() {
 		'context'    => 'side',
 	));
 	$cmb->add_field( array(
-		'name'       => __( 'Save These Options', 'cmb2' ),
+		'name'       => __( 'Publish?', 'cmb2' ),
+		'desc'       => __( 'Save These Options', 'cmb2' ),
 		'id'         => 'my_save_button',
 		'type'       => 'options_save_button',
 		'show_names' => false,
