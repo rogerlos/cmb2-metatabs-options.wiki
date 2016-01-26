@@ -32,7 +32,7 @@ _null_ (`null`) will add your options page but not make it visible in the menu s
 #### postslug
 `$args['postslug'] = (string) ''`
 
-**Optional.** This allows you to specify the slug of a custom post type to add an options page to a custom post type (or 'page' to add an options page to the page menu). As far as I know, `'topmenu'` must be "edit.php" for this to work successfully.
+**Optional.** This allows you to specify the slug of a custom post type to add an options page there (or specify 'page' to add to the page menu). As far as I know, `'topmenu'` must be "edit.php" for this to work successfully.
 
 ---
 
