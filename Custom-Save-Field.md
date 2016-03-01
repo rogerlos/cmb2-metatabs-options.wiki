@@ -1,10 +1,10 @@
 CMO includes a new field type for CMB2, allowing you to add a save button to a metabox.
 
-A note on saving: When you click any save button on a CMO options page, all values, including those in tabs not visible at the moment, are saved. You can have multiple save buttons (for example, you want to add it to the final metabox on each tab).
+When you click any save button on a CMO options page, all values, including those in tabs not visible at the moment, are saved. It's OK to have multiple save buttons (for example, you want to add one to the final metabox in each tab).
 
-By default, CMO adds a save button at the bottom of the options page. You can hide that button by setting the `savetxt` argument to be an empty string.
+By default, CMO adds a save button at the bottom of the options page. You can hide that button by setting the `savetxt` configuration argument to be an empty string.
 
-This field is extremely simple:
+This field is extremely simple when configuring:
 
 ```
 $cmb->add_field( array(
@@ -15,4 +15,4 @@ $cmb->add_field( array(
 ));
 ```
 
-Whatever you place in `'desc'` will show up as text on the save button. 
+Whatever text you place in the `'desc'` key will show up as text on your save button. 
