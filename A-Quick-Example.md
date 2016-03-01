@@ -1,14 +1,14 @@
 This example shows off a few things about CMO, including:
 
-* _WordPress Admin Menu:_ added to "**Settings**"
-* _Page Columns:_ **2** (includes a sidebar with metabox assigned to it)
+* _Location on the WordPress Admin Menu:_ added to "**Settings**"
+* _Admin Page Columns:_ **2** (includes a sidebar, with metabox assigned to it)
 * _Metaboxes:_ **3** 
 * _Tabs:_ **2** (each assigned a single metabox)
-* _Save Button:_ Added to the sidebar metabox with custom wording
+* _Save Button:_ Added to the sidebar metabox, with custom wording instead of "Save"
 
-You do not _have_ to inject any data if you'd prefer to code them directly into the class. (But then how would you add another options page?)
+You do not _have_ to inject any data if you'd prefer to code the values directly into the class--but then how would you add another options page?
 
-CMO can also find metaboxes you've configured elsewhere in your program. See the metaboxes page.
+CMO can also find metaboxes you've configured elsewhere in your program. See the metaboxes page for more details.
 
 ```php
 add_action( 'cmb2_admin_init', 'my_options_page' );
@@ -108,7 +108,7 @@ function my_options_page() {
 }
 ```
 
-If you had configured the boxes properly elsewhere in your program and were not using tabs, custom save button or multiple columns, creating the page could be accomplished as easily as this:
+If you have configured the metaboxes properly elsewhere in your program (and were not using tabs), a custom save button or multiple columns like the example above, creating the options page can be accomplished as easily as this:
 
 ```php
 add_action( 'cmb2_admin_init', 'my_options_page' );
