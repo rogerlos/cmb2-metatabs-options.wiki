@@ -1,11 +1,11 @@
-CMO has two filters available for you to add HTML markup before or after the options page form. Either expects the string sent to the filter to be HTML, but this is not actually checked at this time.
+CMO has two filters available for you to add HTML markup before or after the options page form (ie, above or below  your metaboxes and tabs). CMO expects either filter to return HTML ready for insertion into the options page.
 
-By default, there is no text before or after the form, so you do not need to work with any passed values.
+By default, there is no pre-existing text affected by these filters; your filter can simply return HTML.
 
 The filters are
 
-* cmb2metatabs_before_form
-* cmb2metatabs_after_form
+* `cmb2metatabs_before_form`
+* `cmb2metatabs_after_form`
 
 Use them like so:
 
@@ -13,6 +13,6 @@ Use them like so:
 add_filter( 'cmb2metatabs_before_form', 'my_before_form' );
 
 function my_before_form() {
-    return '<p>Some stuff before the form!</p>';
+    return '<p>Lorem ipsum dolor...</p>';
 }
 ```
