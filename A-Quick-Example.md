@@ -108,7 +108,7 @@ function my_options_page() {
 }
 ```
 
-If you have configured the metaboxes properly elsewhere in your program (and were not using tabs), a custom save button or multiple columns like the example above, creating the options page can be accomplished as easily as this:
+If you have configured the metaboxes properly elsewhere in your program (and were not using tabs), a custom save button or multiple columns (as illustrated above), creating an options page can be accomplished as easily as this:
 
 ```php
 add_action( 'cmb2_admin_init', 'my_options_page' );
