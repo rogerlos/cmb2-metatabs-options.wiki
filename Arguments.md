@@ -30,6 +30,8 @@ _Existing WP admin page_ (for example, `'general-options.php'`) will add your op
 
 _null_ (`null`) will add your options page, but not make it visible in the menu system. You will need to link to it directly from elsewhere in admin.
 
+Version 1.0.2: This can now also be set from within the `menuargs` option, see below.
+
 ---
 
 #### postslug
@@ -42,9 +44,35 @@ _null_ (`null`) will add your options page, but not make it visible in the menu 
 #### menuargs
 `$args['menuargs'] = array()`
 
-**Optional.** This should be a plain array which matches the arguments, in order, normally provided to the WordPress `add_menu_page()` or `add_submenu_page()` functions. This allows you to adjust menu text and other parameters, but note that you *must* also include the CMO required arguments, above, despite the possibility they may be repeated within this argument.
+**Optional.** As of version 1.0.2, this is an associative array which can contain the following keys, all named per the WP docs for `add_menu_page()` or `add_submenu_page()`. Their formats must match the WP documentation for the parameter, but CMO does not actually check to see if they're properly formatted, for the most part.
 
-CMO simple-mindedly looks at the number of array elements in this argument when determining whether to call `add_menu_page()` (7) or `add_submenu_page()` (6). CMO does not do much checking of this data, and you may get a fatal PHP error if you're not careful with this argument. (Use only if you have a compelling reason to do so.)
+`$args['menuargs']['parent_slug'] = (string) $args['topmenu']`
+
+This is the same as setting `topmenu` above. Either one will trigger adding a submenu page; leave both blank for new top menu. This value will always take priority over `topmenu` (which is now deprecated).
+
+`$args['menuargs']['page_title'] = (string) $args['title']`
+
+This can be set, but currently CMO will not utilize it as anything other than a parameter when calling WP's `add_menu_page()` or `add_submenu_page()`. `$args['title']` must still be set.
+
+`$args['menuargs']['menu_title'] = (string) $args['title']`
+
+By default, the menu title will be set to the page title.
+
+`$args['menuargs']['capability'] = (string) 'manage_options'`
+
+The WordPress capability required to see the menu.
+
+`$args['menuargs']['menu_slug'] = (string) $args['key']`
+
+The WordPress identifier for your menu. Defaults to the options key.
+
+`$args['menuargs']['icon_url'] = (string) ''`
+
+For a top-level menu, allows setting the icon.
+
+`$args['menuargs']['position'] = (int) null`
+
+Use to adjust your menu's position in the admin bar.
 
 ---
 
