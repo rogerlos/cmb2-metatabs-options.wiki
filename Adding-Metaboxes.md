@@ -1,14 +1,14 @@
 You can add metaboxes to a CMO options page by:
 
-* Adding them to an array which you inject into the class via the `boxes` argument, see the "Quick Example"
-* Adding them directly to the class (ie, "hard coding" them), doing so within the `cmb2_metaboxes()` method
-* Adding them anywhere else in your program in the usual CMB2 fashion, as long as you do so before calling `new Cmb2_Metatabs_Options()`.
+* Adding boxes to an array which you inject into the class via the `boxes` argument, see the "Quick Example". This array can contain either/mixed CMB2 metabox objects or CMB2 metabox id strings.
+* Adding boxes directly to the class (ie, "hard coding" them), doing so within the `cmb2_metaboxes()` method
+* Adding boxes elsewhere in your program in the usual CMB2 fashion, as long as you do so before calling `new Cmb2_Metatabs_Options()`.
 
 If you use the final option, you still need to heed the following "rules":
 
 **Important:** There are two parameters you *must* add to your metaboxes for them to display _and_ save successfully on your options page.
 
-Consider a simple box added to our options page:
+Consider this simple box:
 
 ```php
 $cmb = new_cmb2_box(
