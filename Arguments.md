@@ -64,7 +64,7 @@ The WordPress capability required to see the menu.
 
 `$args['menuargs']['menu_slug'] = (string) $args['key']`
 
-The WordPress identifier for your menu. Defaults to the options key.
+The WordPress identifier for your menu. Defaults to the options key. Note that if you make this the same as your parent page's slug, the default WordPress action is to make the submenu page point at the same page as the parent, but use the submenupage 's `menu_title` in the menu. This is how WP has "Posts" and its first child "All Posts" point at the same page.
 
 `$args['menuargs']['icon_url'] = (string) ''`
 
@@ -73,6 +73,10 @@ For a top-level menu, allows setting the icon.
 `$args['menuargs']['position'] = (int) null`
 
 Use to adjust your menu's position in the admin bar.
+
+`$args['menuargs']['network'] = (bool) false`
+
+If you have a multisite installation, setting this to true will add your menu page to the network menu. (Added 1.1.0)
 
 ---
 
@@ -84,9 +88,9 @@ Use to adjust your menu's position in the admin bar.
 ---
 
 #### boxes
-`$args['boxes'] = array() \\ Array of CMB2 box objects`
+`$args['boxes'] = array() \\ Array of CMB2 box objects and/or CMB2 box IDs`
 
-**Optional.** But recommended. See metaboxes in wiki.
+**Optional.** But recommended. See metaboxes in wiki. (CMB2 box IDs added 1.1.0)
 
 ---
 
@@ -108,3 +112,24 @@ Use to adjust your menu's position in the admin bar.
 `$args['savetxt'] = (string) 'Save'`
 
 **Optional.** If you set this argument to an empty string, the save button below the form will be removed, and your options can only be saved if you add a save button back with the custom field type `options_save_button` within one of your metaboxes (see the wiki page). If you pass a string to this argument, the save button below the form will display that string instead of the default "Save".
+
+---
+
+#### regkey
+`$args['regkey'] = (bool) true`
+
+**Optional.** If set to false, CMO will NOT register the option key you pass to it. This of course assumes you have done so elsewhere in your program. (Added 1.1.0)
+
+---
+
+#### getboxes
+`$args['getboxes'] = (bool) true`
+
+**Optional.** If set to false, CMO will NOT call `CMB2_Boxes::get_all()` if the `boxes` array is empty. This allows a text-only options page to be created (via the before and after filters). (Added 1.1.0)
+
+---
+
+#### load
+`$args['load'] = array()`
+
+**Optional.** This is an array of arrays allowing WordPress `load-` actions to be called by an options page. See separate page in this wiki to learn how to configure these. (Added 1.1.0)
