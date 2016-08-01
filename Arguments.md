@@ -76,7 +76,7 @@ Use to adjust your menu's position in the admin bar.
 
 `$args['menuargs']['network'] = (bool) false`
 
-If you have a multisite installation, setting this to true will add your menu page to the network menu. (Added 1.1.0)
+If you have a multisite installation, setting this to true will add your menu page to the network menu. _(Added 1.1.0)_
 
 ---
 
@@ -90,7 +90,7 @@ If you have a multisite installation, setting this to true will add your menu pa
 #### boxes
 `$args['boxes'] = array() \\ Array of CMB2 box objects and/or CMB2 box IDs`
 
-**Optional.** But recommended. See metaboxes in wiki. (CMB2 box IDs added 1.1.0)
+**Optional.** But recommended. See metaboxes in wiki. _(CMB2 box IDs added 1.1.0)_
 
 ---
 
@@ -125,11 +125,25 @@ If you have a multisite installation, setting this to true will add your menu pa
 #### getboxes
 `$args['getboxes'] = (bool) true`
 
-**Optional.** If set to false, CMO will NOT call `CMB2_Boxes::get_all()` if the `boxes` array is empty. This allows a text-only options page to be created (via the before and after filters). (Added 1.1.0)
+**Optional.** If set to false, CMO will NOT call `CMB2_Boxes::get_all()` if the `boxes` array is empty. This allows a text-only options page to be created (via the before and after filters). _(Added 1.1.0)_
 
 ---
 
 #### load
 `$args['load'] = array()`
 
-**Optional.** This is an array of arrays allowing WordPress `load-` actions to be called by an options page. See separate page in this wiki to learn how to configure these. (Added 1.1.0)
+**Optional.** This is an array of arrays allowing WordPress `load-` actions to be called by an options page. See separate page in this wiki to learn how to configure these. _(Added 1.1.0)_
+
+---
+
+#### class
+`$args['class'] = (string) ''`
+
+**Optional.** Add a class or classes (separated by spaces) to the WordPress admin page wrap div. Useful if using your own styles. _(Added 1.1.1)_
+
+---
+
+#### class
+`$args['admincss'] = (bool|string) TRUE`
+
+**Optional.** If you set this to false, the "clean up" CSS CMO adds by default will be removed. If this is a string, it will be assumed (without validating!) that this is CSS to be added to the page. _(Added 1.1.1)_
