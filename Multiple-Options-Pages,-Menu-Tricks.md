@@ -8,7 +8,7 @@
 * If a submenu page has the same menu slug as the parent page, WordPress will display it in the submenu but link it to the parent page. This is the trick WP uses for posts, pages, etc: top-level menus with a different label than the first child, despite linking to and displaying the same page.
 
 ```php
-// parent page
+// parent page -- boxes, etc left out for clarity
 $args = array(
     'key'      => 'fabulous_opts',
     'title'    => 'Fabulous Plugin Options',
