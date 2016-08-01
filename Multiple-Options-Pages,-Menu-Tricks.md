@@ -33,7 +33,7 @@ $args = array(
 new CMB2_Metatabs_Options( $args );
 ```
 
-* You can insert a horizontal rule into a menu via a hack, introducing a span into the menu title. In CMO configuration, it would look like this:
+* You can insert a horizontal rule into a menu via a hack, introducing a span into the menu title. In CMO configuration, it would look like this (the styling of the line is up to you, this inserts a nearly-white line):
 
 ```php
 $args = array(
@@ -42,8 +42,9 @@ $args = array(
     'regkey'   => FALSE,
     'menuargs' => array(
         'parent_slug' => 'my_parent_page',
-        'menu_title'  => '<span style="display:block;margin:1px 0 1px -5px;padding:0;'
-                         . 'height:1px;line-height:1px;background:#ccc;"></span>',
+        'menu_title'  => '<span style="display:block;margin:1px 0 1px -5px;'
+                         . 'padding:0;height:1px;line-height:1px;'
+                         . 'background:#ccc;"></span>',
         'menu_slug'   => '#',
     ),
 )
