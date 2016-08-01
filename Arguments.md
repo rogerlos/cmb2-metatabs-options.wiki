@@ -143,7 +143,7 @@ If you have a multisite installation, setting this to true will add your menu pa
 
 ---
 
-#### class
+#### admincss
 `$args['admincss'] = (bool|string) TRUE`
 
 **Optional.** If you set this to false, the "clean up" CSS CMO adds by default will be removed. If this is a string, it will be assumed (without validating!) that this is CSS to be added to the page. _(Added 1.1.1)_
