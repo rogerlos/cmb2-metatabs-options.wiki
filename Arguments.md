@@ -84,7 +84,7 @@ CMO will check for this capability before displaying the page in admin. Options 
 
 * `''` (empty string, default): CMO uses the `['menuargs']['capability']` argument
 * `FALSE`: CMO will not check user capabilities before displaying page
-* `your_string` (WordPress capability): CMO will check this capability before displaying page
+* `'your_string'` (WordPress capability): CMO will check this capability before displaying page
 
 _(Added 1.2)_
 
@@ -157,3 +157,10 @@ _(Added 1.2)_
 `$args['admincss'] = (bool|string) TRUE`
 
 **Optional.** If you set this to false, the "clean up" CSS CMO adds by default will be removed. If this is a string, it will be assumed (without validating!) that this is CSS to be added to the page. _(Added 1.1.1)_
+
+---
+
+#### plugincss
+`$args['plugincss'] = (bool) TRUE`
+
+**Optional.** If set to false, the plugin CSS will not be added, even if you send custom CSS via `['menuargs']['admincss']`. _(Added 1.2)_
