@@ -78,6 +78,16 @@ Use to adjust your menu's position in the admin bar.
 
 If you have a multisite installation, setting this to true will add your menu page to the network menu. _(Added 1.1.0)_
 
+`$args['menuargs']['view_capability'] = (bool|string) ''`
+
+CMO will check for this capability before displaying the page in admin. Options are:
+
+* `''` (empty string, default): CMO uses the `['menuargs']['capability']` argument
+* `FALSE`: CMO will not check user capabilities before displaying page
+* `your_string` (WordPress capability): CMO will check this capability before displaying page
+
+_(Added 1.2)_
+
 ---
 
 #### jsuri
